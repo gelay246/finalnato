@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #fff0f5, #fde2ec);
+  overflow: hidden;
+}
+
+/* Slides */
+.slide {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+/* Slide 1 */
+.slide-one {
+  flex-direction: column;
+}
+
+.center-box {
+  text-align: center;
+}
+
+.center-box h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  color: #c2185b;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 35px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #d81b60;
+  transform: scale(1.05);
+}
+
+/* Slide 2 */
+.slide-two {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Message */
+.message {
+  width: 45%;
+}
+
+.message h2 {
+  font-family: 'Playfair Display', serif;
+  color: #ad1457;
+  margin-bottom: 20px;
+}
+
+.scroll-box {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.scroll-box p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #880e4f;
+}
+
+/* Photo Side */
+.photo-side {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.circle-frame {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  border: 8px solid white;
+}
+
+.circle-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Falling hearts & flowers */
+.falling-container {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+}
+
+.fall {
+  position: absolute;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
